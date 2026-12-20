@@ -1,0 +1,4 @@
+interface:
+  display_name: "明度摄影"
+  short_description: "参照样片分批处理黑白建筑与风光照片，调整局部光影并生成对比图"
+  default_prompt: "用 $mingdu-photography 参照样片分批制作明度摄影作品，保留原片并输出对比图。"
